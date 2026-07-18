@@ -109,12 +109,12 @@ export function usePipelineStore() {
   }, []);
 
   const onNodesChange = useCallback((changes: NodeChange<PipelineNode>[]) => {
-    const nextNodes = applyNodeChanges(changes, state.nodes);
+    const nextNodes = applyNodeChanges(changes as any, state.nodes as any) as PipelineNode[];
     updateState({ nodes: nextNodes });
   }, []);
 
   const onEdgesChange = useCallback((changes: EdgeChange<PipelineEdge>[]) => {
-    const nextEdges = applyEdgeChanges(changes, state.edges);
+    const nextEdges = applyEdgeChanges(changes as any, state.edges as any) as PipelineEdge[];
     const evaluated = reEvaluateEdges(state.nodes, nextEdges);
     updateState({ edges: evaluated });
   }, []);
@@ -126,7 +126,7 @@ export function usePipelineStore() {
       type: 'contractEdge',
     } as PipelineEdge;
 
-    const nextEdges = addEdge(newEdge, state.edges) as PipelineEdge[];
+    const nextEdges = addEdge(newEdge as any, state.edges as any) as PipelineEdge[];
     const evaluated = reEvaluateEdges(state.nodes, nextEdges);
     updateState({ edges: evaluated });
   }, []);

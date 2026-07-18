@@ -15,7 +15,7 @@ import {
   Sparkles,
   ChevronRight,
 } from 'lucide-react';
-import { PipelineStepNodeData, NodeCategory } from '../../../types/pipeline';
+import { PipelineNode, NodeCategory } from '../../../types/pipeline';
 import { usePipelineStore } from '../../../store/usePipelineStore';
 
 const categoryIcons: Record<NodeCategory, React.ElementType> = {
@@ -40,7 +40,7 @@ const categoryBadgeStyles: Record<NodeCategory, { bg: string; text: string; bord
   'custom': { bg: 'bg-slate-800/60', text: 'text-slate-300', border: 'border-slate-600/40' },
 };
 
-export const PipelineStepNode = memo(({ id, data, selected }: NodeProps<PipelineStepNodeData>) => {
+export const PipelineStepNode = memo(({ id, data, selected }: NodeProps<PipelineNode>) => {
   const { setSelectedNode, selectedNodeId } = usePipelineStore();
   const IconComponent = categoryIcons[data.category] || Code2;
   const badgeStyle = categoryBadgeStyles[data.category] || categoryBadgeStyles.custom;

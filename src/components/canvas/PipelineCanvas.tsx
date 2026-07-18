@@ -5,6 +5,8 @@ import {
   Controls,
   MiniMap,
   BackgroundVariant,
+  NodeTypes,
+  EdgeTypes,
 } from '@xyflow/react';
 import '@xyflow/react/dist/style.css';
 import { PipelineStepNode } from './nodes/PipelineStepNode';
@@ -20,12 +22,12 @@ import {
   FileCheck,
 } from 'lucide-react';
 
-const nodeTypes = {
-  pipelineStep: PipelineStepNode,
+const nodeTypes: NodeTypes = {
+  pipelineStep: PipelineStepNode as any,
 };
 
-const edgeTypes = {
-  contractEdge: ContractEdge,
+const edgeTypes: EdgeTypes = {
+  contractEdge: ContractEdge as any,
 };
 
 export const PipelineCanvas: React.FC = () => {
@@ -81,7 +83,7 @@ export const PipelineCanvas: React.FC = () => {
         />
 
         <MiniMap
-          nodeColor={(n) => {
+          nodeColor={(n: any) => {
             if (n.data?.status === 'error') return '#f43f5e';
             if (n.data?.status === 'running') return '#818cf8';
             if (n.data?.status === 'success') return '#10b981';

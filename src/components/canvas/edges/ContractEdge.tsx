@@ -11,7 +11,7 @@ import {
   HelpCircle,
   Sparkles,
 } from 'lucide-react';
-import { ContractEdgeData } from '../../../types/pipeline';
+import { PipelineEdge } from '../../../types/pipeline';
 import { usePipelineStore } from '../../../store/usePipelineStore';
 import { ContractMismatchPopover } from '../ContractMismatchPopover';
 
@@ -26,7 +26,7 @@ export const ContractEdge = memo(
     targetPosition,
     data,
     selected,
-  }: EdgeProps<ContractEdgeData>) => {
+  }: EdgeProps<PipelineEdge>) => {
     const [isPopoverOpen, setIsPopoverOpen] = useState(false);
     const { setSelectedEdge, selectedEdgeId } = usePipelineStore();
 

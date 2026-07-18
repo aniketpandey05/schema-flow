@@ -11,7 +11,7 @@ export type NodeCategory =
   | 'validator'
   | 'custom';
 
-export interface PipelineStepNodeData {
+export interface PipelineStepNodeData extends Record<string, unknown> {
   title: string;
   category: NodeCategory;
   description: string;
@@ -27,7 +27,7 @@ export interface PipelineStepNodeData {
 
 export type PipelineNode = Node<PipelineStepNodeData>;
 
-export interface ContractEdgeData {
+export interface ContractEdgeData extends Record<string, unknown> {
   evaluation?: ContractEvaluationResult;
   selected?: boolean;
 }

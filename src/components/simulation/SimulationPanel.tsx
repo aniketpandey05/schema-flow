@@ -111,7 +111,7 @@ export const SimulationPanel: React.FC = () => {
                     <div className="mb-2 p-2 bg-rose-950/60 rounded-lg border border-rose-800/40 text-[11px] text-rose-300 space-y-1">
                       {step.validationErrors.map((err, errIdx) => (
                         <div key={errIdx} className="font-mono">
-                          ✕ {err}
+                          - {err}
                         </div>
                       ))}
                     </div>

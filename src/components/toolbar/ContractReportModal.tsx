@@ -195,8 +195,8 @@ export const ContractReportModal: React.FC = () => {
         <div className="p-4 border-t border-slate-800 bg-slate-950/60 flex items-center justify-between">
           <span className="text-xs text-slate-400 font-mono">
             {breakingEdges.length === 0
-              ? '✓ All pipeline edges meet strict data contract integrity.'
-              : `⚠️ ${breakingEdges.length} breaking contract(s) need resolution before deployment.`}
+              ? 'All pipeline edges meet strict data contract integrity.'
+              : `${breakingEdges.length} breaking contract(s) need resolution before deployment.`}
           </span>
 
           <button

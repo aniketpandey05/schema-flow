@@ -16,9 +16,9 @@
 
 - **Interactive Visual Canvas**: Powered by `@xyflow/react`, featuring custom dark mode pipeline nodes, minimap, background grid, and automated Dagre layout.
 - **Dynamic Data Contract Compatibility Engine**:
-  - 🟢 **Valid Contract (Emerald Glowing Edge)**: Source Output Schema strictly satisfies all required target fields with covariant data types.
-  - 🔴 **Breaking Contract (Rose Pulsing Edge & Warning Badge)**: Detects missing required keys, type mismatches (e.g. `string` vs `number`), or incompatible array item schemas.
-  - 🟡 **Lenient / Partial Contract (Amber Edge)**: Required properties match, with optional property variations.
+  - **Valid Contract (Emerald Glowing Edge)**: Source Output Schema strictly satisfies all required target fields with covariant data types.
+  - **Breaking Contract (Rose Pulsing Edge & Warning Badge)**: Detects missing required keys, type mismatches (e.g. `string` vs `number`), or incompatible array item schemas.
+  - **Lenient / Partial Contract (Amber Edge)**: Required properties match, with optional property variations.
 - **Diagnostic Popover & One-Click Auto-Fix**: Inspect exact schema diffs and click "Auto-Fix All Issues" to instantly synthesize schema patches.
 - **Dual Schema Inspector**:
   - **Visual Schema Tree**: Add/remove fields, modify types (`string`, `number`, `integer`, `boolean`, `object`, `array`), toggle `required` checkboxes, and edit field descriptions.
@@ -30,8 +30,8 @@
   - Full Pipeline State JSON (`.json`)
   - High-Resolution Canvas Diagram (`.png` & `.svg`)
 - **Preloaded Industry Presets**:
-  - *Multi-Agent AI Tool Chaining* (Web Scraper $\rightarrow$ Summarizer & Sentiment $\rightarrow$ Slack / Vector DB)
-  - *E-Commerce Order Fulfillment* (Webhook $\rightarrow$ Fraud Detection $\rightarrow$ Stripe Payment $\rightarrow$ Invoice PDF)
+  - *Multi-Agent AI Tool Chaining* (Web Scraper -> Summarizer & Sentiment -> Slack / Vector DB)
+  - *E-Commerce Order Fulfillment* (Webhook -> Fraud Detection -> Stripe Payment -> Invoice PDF)
   - *Broken Contract Demo* (Intentional type mismatch and missing required key with interactive resolution)
 
 ---
@@ -100,4 +100,4 @@ src/
 ---
 
 ## License
-MIT License © 2026 Aniket Pandey
+MIT License (c) 2026 Aniket Pandey

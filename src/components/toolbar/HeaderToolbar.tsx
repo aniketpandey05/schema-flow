@@ -120,8 +120,8 @@ export const HeaderToolbar: React.FC = () => {
                 {contractStats.breaking}
               </span>
             ) : (
-              <span className="px-1.5 py-0.2 bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 rounded-full text-[10px] font-mono font-bold">
-                ✓
+              <span className="px-1.5 py-0.5 bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 rounded-full text-[10px] font-mono font-bold">
+                OK
               </span>
             )}
           </button>

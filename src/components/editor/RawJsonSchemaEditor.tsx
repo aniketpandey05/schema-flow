@@ -134,7 +134,7 @@ export const RawJsonSchemaEditor: React.FC<RawJsonSchemaEditorProps> = ({
         </div>
       ) : (
         <div className="flex items-center justify-between text-[11px] text-slate-500 px-1 font-mono">
-          <span>✓ Valid JSON Schema Structure</span>
+          <span>Valid JSON Schema Structure</span>
           <span>Draft-07 / 2020-12 Compatible</span>
         </div>
       )}

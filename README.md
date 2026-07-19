@@ -40,7 +40,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/aniketpandey25092005/schema-flow.git
+git clone https://github.com/aniketpandey05/schema-flow.git
 
 # Install dependencies
 npm install

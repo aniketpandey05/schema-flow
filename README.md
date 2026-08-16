@@ -99,5 +99,4 @@ src/
 
 ---
 
-## License
-MIT License (c) 2026 Aniket Pandey
+
